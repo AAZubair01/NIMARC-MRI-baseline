@@ -10,7 +10,7 @@ Official inference and evaluation code for the NIMARC-MRI benchmark.
 - **Model:** 2D U-Net, 7,701,825 parameters, trained on 3D-consistent synthetic
   respiratory motion (v8), L1 loss, Adam (lr 1e-4), PyTorch 2.1.0.
 - **Weights:** `weights/best_model_ft.pth` (~30 MB). On GitHub, this file is
-  distributed as a **Release asset**, not in git history.
+  distributed as a **https://github.com/AAZubair01/NIMARC-MRI-baseline/releases/tag/v1.0**, not in git history.
 
 ## Installation
 
