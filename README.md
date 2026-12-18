@@ -79,4 +79,4 @@ agreement via Zenodo and is **not** covered by the MIT License.
 
 ## Contact
 
-Abdulrazaq A. Zubair — abdulrazaq.zubair@fuhsa.edu.ng
+Abdulrazaq A. Zubair — abdulrazaq.zubair@fuhsa.edu.ng, aazubair01@gmail.com
