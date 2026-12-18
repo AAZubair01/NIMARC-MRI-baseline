@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+outputs/
+results.csv
+# Do NOT commit the weights to git; upload best_model_ft.pth as a GitHub Release asset.
+weights/*.pth
