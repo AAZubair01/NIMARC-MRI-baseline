@@ -5,6 +5,8 @@ Official inference and evaluation code for the NIMARC-MRI benchmark.
 > **Zubair et al.** — *NIMARC-MRI: Abdominal HASTE Dataset and a Baseline U-Net
 > Exposing the Synthetic-to-Real Gap in Low-Resource Motion Correction.*
 > MICCAI MIRASOL 2026 (Springer LNCS). Preprint on arXiv.
+>
+> Saidu Tukur saeedtukour-blip - Contributor
 
 - **Dataset (restricted access):** https://doi.org/10.5281/zenodo.22115936
 - **Model:** 2D U-Net, 7,701,825 parameters, trained on 3D-consistent synthetic
@@ -70,7 +72,7 @@ Dataset and a Baseline U-Net Exposing the Synthetic-to-Real Gap in
 Low-Resource Motion Correction. MICCAI MIRASOL 2026, Springer LNCS.
 Dataset: https://doi.org/10.5281/zenodo.22115936
 ```
-saeedtukour-blip - Contributor
+
 ## License
 
 Code is released under the MIT License (see `LICENSE`).
