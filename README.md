@@ -70,7 +70,7 @@ Dataset and a Baseline U-Net Exposing the Synthetic-to-Real Gap in
 Low-Resource Motion Correction. MICCAI MIRASOL 2026, Springer LNCS.
 Dataset: https://doi.org/10.5281/zenodo.22115936
 ```
-
+saeedtukour-blip - Contributor
 ## License
 
 Code is released under the MIT License (see `LICENSE`).
